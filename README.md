@@ -17,9 +17,7 @@ results — no database required.
 3. **Laboratory Data Analyzer** — upload a CSV of experimental readings;
    Pandas computes average/max/min/std dev/correlation and Matplotlib/
    Seaborn render charts.
-4. **Visualization** — line charts, bar charts, scatter plots, distribution
-   plots, and correlation heatmaps.
-5. **Experiment Analysis** — guided predefined experiments: temperature vs
+4. **Experiment Analysis** — guided predefined experiments: temperature vs
    reaction rate, concentration vs reaction rate, titration analysis,
    density experiment, and a simple gas-law experiment.
 
@@ -59,6 +57,25 @@ ChemLab_Analytics/
 │   └── js/script.js
 └── graphs/                    # (reserved for saved chart exports)
 ```
+chemLab Analysis
+
+<img width="936" height="425" alt="image" src="https://github.com/user-attachments/assets/8ef294e7-b02a-4288-9f1e-42d1c7199a36" />
+
+Chemistry Calculator
+
+<img width="923" height="428" alt="image" src="https://github.com/user-attachments/assets/18950c0a-2c30-4e01-b581-b7291a1d964f" />
+
+Mathematics & Statistics
+
+<img width="953" height="436" alt="image" src="https://github.com/user-attachments/assets/d06f8005-b086-4403-b284-f0d7f3e02745" />
+
+Laboratory Data Analyzer
+
+<img width="817" height="401" alt="image" src="https://github.com/user-attachments/assets/382f489f-0311-40fa-b0f6-64928c92607b" />
+
+Experiment Analysis
+
+<img width="926" height="426" alt="image" src="https://github.com/user-attachments/assets/c3df32ce-53f1-4361-afc6-99754cf89da6" />
 
 ## How it works
 
@@ -86,6 +103,3 @@ ChemLab_Analytics/
   example: `Temperature,Reaction_Rate`.
 - No external services or database are used — everything runs locally.
 
-## Author 
-
-- Huzeib Khan
